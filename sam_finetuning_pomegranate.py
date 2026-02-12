@@ -10,8 +10,8 @@ Novel Contributions:
 3. Parameter-efficient training (0.36% trainable parameters)
 4. Achieving better performance than zero-shot with minimal data
 
-Author: [Your Name]
-Date: 2024
+Author: [Hosna Zarei]
+Date: 2026
 """
 
 import torch
